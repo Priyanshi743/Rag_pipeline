@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RAG Pipeline Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>RAG Pipeline Interface</h1>
+
+        <!-- Upload Section -->
+        <section>
+            <h2>Upload Documents</h2>
+            <input type="file" id="fileInput" multiple>
+            <button onclick="uploadFiles()">Upload</button>
+            <p id="uploadStatus"></p>
+        </section>
+
+        <!-- Query Section -->
+        <section>
+            <h2>Ask a Question</h2>
+            <input type="text" id="questionInput" placeholder="Enter your question">
+            <button onclick="askQuestion()">Ask</button>
+            <div id="answerBox"></div>
+        </section>
+
+        <!-- Metadata Section -->
+        <section>
+            <h2>Uploaded Documents</h2>
+            <button onclick="fetchMetadata()">Refresh Metadata</button>
+            <ul id="metadataList"></ul>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
